@@ -4,6 +4,8 @@ from django.conf import settings
 from rest_framework.views import APIView
 from rest_framework.response import Response
 from rest_framework.permissions import AllowAny,IsAuthenticated
+from orders.models import OrderItemsModel,OrdersModel
+from cart.models import BagModel
 
 
 class CreateRazorpayOrder(APIView):
@@ -34,8 +36,6 @@ class CreateRazorpayOrder(APIView):
 
 
 
-from orders.models import OrderItemsModel,OrdersModel
-from cart.models import BagModel
 
 class VerifyPayment(APIView):
     

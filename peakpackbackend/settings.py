@@ -98,7 +98,7 @@ CORS_ALLOW_HEADERS = [
     "content-type",
     "accept",
     "user-agent",
-    "x-csrftoken",
+    "x-csrftoken", 
     "x-requested-with",
 ]
 

@@ -21,3 +21,4 @@ class FavoritesSerializer(serializers.ModelSerializer):
         model = FavoritesModel
         fields = '__all__'
         
+ 

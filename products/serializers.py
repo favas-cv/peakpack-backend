@@ -21,7 +21,7 @@ class ProductsSerializer(serializers.ModelSerializer):
         model = ProductsModel
         fields = '__all__'
         read_only_fields = ['image_url']#this is giving for the imageurl cant give by the user auto
-        #only it happeing in bckend auto convert this  from file to url 
+         #only it happeing in bckend auto convert this  from file to url 
         #so when need bulk updae comment this !
         
         

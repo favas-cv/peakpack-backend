@@ -186,4 +186,4 @@ class AdminDashboardProduct(APIView):
             "total_products":count,
             "category_data":categorybycount
         })
-        
+         

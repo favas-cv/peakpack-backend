@@ -21,7 +21,7 @@ class CreateOrderApiView(APIView):
         address_id = req.data.get('address_id')
         paymentmethod = req.data.get('paymentmethod')
         
-        # status = req.data.get('status')
+        # status = req.data.get('status') 
         
         cart_items = BagModel.objects.filter(user=user).select_related('product')
         
